@@ -11209,5 +11209,26 @@
     ],
     "longevity": "Up To 20 Hours+ in Clothes",
     "oilPurity": "Concentration of Oil - 66%"
+  },
+  {
+    "id": "jovan-musk",
+    "name": "Jovan Musk",
+    "image": "/src/assets/images/normaloibotol.jpg",
+    "sizes": [
+      {
+        "size": "30 ml",
+        "price": 1100
+      },
+      {
+        "size": "50 ml",
+        "price": 1833
+      },
+      {
+        "size": "100 ml",
+        "price": 3300
+      }
+    ],
+    "longevity": "Up To 20 Hours+ in Clothes",
+    "oilPurity": "Concentration of Oil - 66%"
   }
 ]
